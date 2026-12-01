@@ -78,7 +78,7 @@ Không chỉ điều khiển âm thanh, ứng dụng còn cho phép bạn thiế
 
 ## 💬 Góp ý thêm tính năng và báo lỗi
 
-Khi báo lỗi, vui lòng cung cấp phiên bản ứng dụng, mẫu tai nghe, phiên bản Android và mô tả thao tác gây lỗi. Không chia sẻ mật khẩu, khóa ký hoặc dữ liệu cá nhân.
+Khi báo lỗi, vui lòng cung cấp phiên bản ứng dụng, mẫu tai nghe, phiên bản Android và mô tả thao tác gây lỗi.
 
 [GitHub Issues](https://github.com/quangkyad/QK-Earbuds-Releases/issues)
 
